@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 25th Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffe6ee,#fff6fa);
+    min-height:100vh;
+}
+
+/* LOCK */
+#lockScreen{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+#lockScreen h1{
+    color:#e56b88;
+}
+
+/* INPUT */
+input{
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    width:250px;
+    text-align:center;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 24px;
+    border:none;
+    border-radius:12px;
+    background:#e56b88;
+    color:white;
+    cursor:pointer;
+}
+
+/* MAIN */
+#mainContent{
+    display:none;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    color:#e56b88;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.flip-card{
+    height:220px;
+    perspective:1000px;
+    cursor:pointer;
+}
+
+.flip-card-inner{
+    position:relative;
+    width:100%;
+    height:100%;
+    transition:transform 0.8s;
+    transform-style:preserve-3d;
+}
+
+.flip-card.open .flip-card-inner{
+    transform:rotateY(180deg);
+}
+
+/* FRONT/BACK */
+.flip-card-front,
+.flip-card-back{
+    position:absolute;
+    inset:0;
+    border-radius:18px;
+    backface-visibility:hidden;
+    overflow:hidden;
+}
+
+/* FRONT IMAGE */
+.flip-card-front{
+    background:url('Pooken2.jpg') center/cover no-repeat;
+    position:relative;
+}
+
+/* NUMBER */
+.flip-card-front span{
+    position:absolute;
+    top:10px;
+    right:10px;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.9);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:700;
+    color:#e56b88;
+}
+
+/* BACK */
+.flip-card-back{
+    background:white;
+    transform:rotateY(180deg);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+    text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="lockScreen">
+    <h1>Hi Pooken ❤️</h1>
+    <p>Enter passcode</p>
+    <input id="password" type="password" placeholder="Passcode">
+    <button onclick="unlock()">Open Surprise</button>
+</div>
+
+<div id="mainContent">
+
+```
+<div class="hero">
+    <h1>Happy 25th Birthday Pooken! ❤️</h1>
+    <p>Click each card</p>
+</div>
+
+<div class="grid">
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>1</span></div><div class="flip-card-back">I love your creativity (EngiMike).</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>2</span></div><div class="flip-card-back">I love the way you hug me and tell me to "shake it off" when I'm mad (while literally physically shaking me).</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>3</span></div><div class="flip-card-back">I love how you always find a way to make me smile.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>4</span></div><div class="flip-card-back">I love your silliness when no one's looking and the way you make everything fun.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>5</span></div><div class="flip-card-back">I love your dancing. Hehehe.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>6</span></div><div class="flip-card-back">I love the way you do "halfsies" with me when we go out to eat.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>7</span></div><div class="flip-card-back">I love the way we share Nutella and biscotti ice cream from Chill-N.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>8</span></div><div class="flip-card-back">I love how you support me in every way.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>9</span></div><div class="flip-card-back">I love the way you reach for my hand like it's Thor's hammer.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>10</span></div><div class="flip-card-back">I love your kindness towards me every day.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>11</span></div><div class="flip-card-back">I love your patience with me... most of the time 😂</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>12</span></div><div class="flip-card-back">I love how hard you work for your goals.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>13</span></div><div class="flip-card-back">I love the way you take the time to explain things to me when I don't understand something.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>14</span></div><div class="flip-card-back">I love the way you surprised me for my birthday by driving down from Gainesville... and then surprised me again this year with a birthday dinner.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>15</span></div><div class="flip-card-back">I love your smile and your laugh.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>16</span></div><div class="flip-card-back">I love when you call me for fun while you're walking or in the car.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>17</span></div><div class="flip-card-back">I love the way you encourage me to be better and believe in myself.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>18</span></div><div class="flip-card-back">I love it when you cuddle me.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>19</span></div><div class="flip-card-back">I love the way you feed me when I'm hangry like it's an emergency...because it is.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>20</span></div><div class="flip-card-back">I love the way you went down the same blue slope (Flying Dutchman) with me ten times in a row just because it was my favorite.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>21</span></div><div class="flip-card-back">I love how excited you get when you talk about something you're passionate about.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>22</span></div><div class="flip-card-back">I love that I can always tell when Angelito Malo is plotting something because you make the exact same face every time.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>23</span></div><div class="flip-card-back">I love that you've gotten me to try things I never thought I'd like.(Tomatoes, guac, mushrooms... and now I'm making mango salsa and eat foods with mushrooms.)</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>24</span></div><div class="flip-card-back">I love that you are my favorite person to just chill and do absolutely nothing with.</div></div></div>
+
+    <div class="flip-card" onclick="this.classList.toggle('open')"><div class="flip-card-inner"><div class="flip-card-front"><span>25</span></div><div class="flip-card-back">I love that after everything, you are still my favorite person and my best friend. ❤️</div></div></div>
+
+</div>
+```
+
+</div>
+
+<script>
+function unlock(){
+    const password = document.getElementById("password").value;
+    if(password === "PACO"){
+        document.getElementById("lockScreen").style.display="none";
+        document.getElementById("mainContent").style.display="block";
+    }
+}
+</script>
+
+</body>
+</html>
